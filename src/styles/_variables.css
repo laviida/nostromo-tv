@@ -1,0 +1,58 @@
+@theme {
+  /* === Primary (Deep Space Teal – Cyan) === */
+  --color-nostromo-primary: #06b6d4;
+  --color-nostromo-primary-dark: #0891b2;
+  --color-nostromo-primary-light: #22d3ee;
+  --color-nostromo-primary-bg: #00040c;
+  --color-nostromo-primary-glow: rgba(6, 182, 212, 0.4);
+
+  /* === Accent (Active Blue – highlights, CTAs) === */
+  --color-nostromo-accent: #3b82f6;
+  --color-nostromo-accent-light: #60a5fa;
+  --color-nostromo-accent-glow: rgba(59, 130, 246, 0.4);
+
+  /* === Dark theme (Deep Space Teal – deep teal/navy palette) === */
+  --color-nostromo-bg: #00040c;
+  --color-nostromo-bg-elevated: #081424;
+  --color-nostromo-surface: #050e1c;
+  --color-nostromo-surface-light: #0a1830;
+  --color-nostromo-card: #050e1c;
+  --color-nostromo-card-hover: #0a1830;
+  --color-nostromo-border: #15294a;
+  --color-nostromo-border-focus: #06b6d4;
+
+  /* === Text === */
+  --color-nostromo-text: #f1f5f9;
+  --color-nostromo-text-muted: #94a3b8;
+  --color-nostromo-text-subtle: #64748b;
+
+  /* === Semantic === */
+  --color-nostromo-success: #22c55e;
+  --color-nostromo-warning: #f59e0b;
+  --color-nostromo-error: #ef4444;
+  --color-nostromo-info: #3b82f6;
+
+  /* === Gradients === */
+  --gradient-hero-horizontal: linear-gradient(
+    to right,
+    var(--color-nostromo-bg) 0%,
+    rgba(0, 4, 12, 0.85) 35%,
+    rgba(0, 4, 12, 0.4) 60%,
+    transparent 100%
+  );
+  --gradient-hero-vertical: linear-gradient(
+    to top,
+    var(--color-nostromo-bg) 0%,
+    rgba(0, 4, 12, 0.6) 30%,
+    transparent 60%
+  );
+  --gradient-card-shine: linear-gradient(135deg, rgba(6, 182, 212, 0.05) 0%, transparent 50%);
+
+  /* === Spacing (TV safe area) === */
+  --tv-safe-x: 72px;
+  --tv-safe-y: 48px;
+
+  /* === Transitions === */
+  --transition-focus: transform 200ms ease-out, box-shadow 200ms ease-out, border-color 200ms ease-out;
+  --transition-fade: opacity 200ms ease-out;
+}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Nostromo</title>
+    <base href="/" />
+    <meta name="viewport" content="width=1920, initial-scale=1" />
+    <meta name="application-name" content="Nostromo" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  </head>
+  <body>
+    <app-root></app-root>
+    <!-- Tizen TV API (loaded only on Tizen runtime) -->
+    <script>
+      if (navigator.userAgent.indexOf("Tizen") > -1) {
+        var s = document.createElement("script");
+        s.src = "$WEBAPIS/webapis/webapis.js";
+        document.head.appendChild(s);
+      }
+    </script>
+  </body>
+</html>

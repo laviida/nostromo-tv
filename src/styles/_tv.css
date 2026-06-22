@@ -1,0 +1,97 @@
+/* === TV-specific base styles === */
+
+/* Focus management for TV remote navigation (D-pad) */
+.tv-focusable {
+  transition: var(--transition-focus);
+  outline: none;
+  border: 2px solid transparent;
+  will-change: transform;
+}
+
+.tv-focusable:focus,
+.tv-focusable:focus-visible {
+  transform: scale(1.05);
+  border-color: var(--color-nostromo-primary);
+  box-shadow:
+    0 0 24px var(--color-nostromo-primary-glow),
+    0 8px 32px rgba(0, 0, 0, 0.6);
+}
+
+/* TV safe area (overscan) */
+.tv-safe-area {
+  padding: var(--tv-safe-y) var(--tv-safe-x);
+}
+
+.tv-safe-x {
+  padding-left: var(--tv-safe-x);
+  padding-right: var(--tv-safe-x);
+}
+
+/* Horizontal scroll row for content carousels */
+.tv-row {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  padding-left: var(--tv-safe-x);
+  padding-right: var(--tv-safe-x);
+}
+
+/* Progress bar for playback */
+.tv-progress {
+  height: 4px;
+  background: var(--color-nostromo-border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.tv-progress-bar {
+  height: 100%;
+  background: var(--color-nostromo-primary);
+  border-radius: 2px;
+  transition: width 100ms linear;
+}
+
+/* Shimmer/skeleton loading */
+.tv-skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-nostromo-surface) 25%,
+    var(--color-nostromo-surface-light) 50%,
+    var(--color-nostromo-surface) 75%
+  );
+  background-size: 200% 100%;
+  animation: tv-shimmer 1.5s infinite ease-in-out;
+  border-radius: 8px;
+}
+
+@keyframes tv-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Badge styles */
+.tv-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tv-badge-primary {
+  background: var(--color-nostromo-primary);
+  color: var(--color-nostromo-bg);
+}
+
+.tv-badge-accent {
+  background: var(--color-nostromo-accent);
+  color: var(--color-nostromo-bg);
+}
